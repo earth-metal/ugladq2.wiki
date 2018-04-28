@@ -1,1 +1,1 @@
-Welcome to the ugladq2 wiki!
+Everything there is to know about uGladQ2 can be found in the README.  For documentation of related projects and any publicly available files needed to play, see the [[Links]] page.
