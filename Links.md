@@ -17,3 +17,7 @@ All files are hosted by [Quaddicted](https://www.quaddicted.com).
 - Windows & Linux: http://mrelusive.com/oldprojects/gladiator/download.shtml.htm
 ## Rocket Arena 2 Client Files
 - Windows & Linux: https://www.quaddicted.com/files/idgames2/planetquake/servers/arena/ra2250cl.exe (For Linux users, the EXE is read-able as a ZIP file.)
+## OSP Tourney DM
+To play Lithium or Insta-gib DM with Gladiator bots, check out [the OSP Tourney mod](http://www.orangesmoothie.org/download.html).
+- Windows: http://osp.dget.cc/orangesmoothie/downloads/tourney-2.5-win32-x86.zip
+- Linux: http://osp.dget.cc/orangesmoothie/downloads/tourney-2.5-linux-x86-glibc.tar.gz
