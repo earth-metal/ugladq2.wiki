@@ -1,4 +1,4 @@
-The original hosts for both Quake 2's official downloads and it's most popular mods are long gone.  Here's a list of active (as of publication) links for files relevant to playing uGladQ2.
+The original hosts for both Quake 2's official downloads and its most popular mods are long gone.  Here's a list of active (as of publication) links for files relevant to playing uGladQ2.
 
 # Official Quake 2 Patches & Add-ons
 All files are hosted by [Quaddicted](https://www.quaddicted.com).
