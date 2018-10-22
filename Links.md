@@ -14,7 +14,10 @@ All files are hosted by [Quaddicted](https://www.quaddicted.com).
 
 # Quake 2 Mod Downloads
 ## Gladiator Bot Downloads
+### v0.96 Full Install
 - Windows & Linux: http://mrelusive.com/oldprojects/gladiator/download.shtml.htm
+### v0.99u Patch, including "Singleplayer Deathmatch" campaign
+- Windows & Linux: http://www.mediafire.com/file/l5zb6rmo9gnso55/gladq2096_to_099u_patch.zip/file
 ## Rocket Arena 2 Client Files
 - Windows & Linux: https://www.quaddicted.com/files/idgames2/planetquake/servers/arena/ra2250cl.exe (For Linux users, the EXE is read-able as a ZIP file.)
 ## OSP Tourney DM
