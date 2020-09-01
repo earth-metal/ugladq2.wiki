@@ -1,7 +1,7 @@
 The original hosts for both Quake 2's official downloads and its most popular mods are long gone.  Here's a list of active (as of publication) links for files relevant to playing uGladQ2.
 
 # Official Quake 2 Patches & Add-ons
-All files are hosted by [Quaddicted](https://www.quaddicted.com).
+Hosted by [Quaddicted](https://www.quaddicted.com).
 ## All of id's Quake 2 Files
 - https://www.quaddicted.com/files/idgames/idstuff/quake2/
 ## Quake 2 v3.20 upgrade, including Deathmatch & ThreeWave CTF levels
@@ -9,6 +9,8 @@ All files are hosted by [Quaddicted](https://www.quaddicted.com).
 - Unix-like: https://www.quaddicted.com/files/idgames/idstuff/quake2/unix/
 
 # Other Compatible Quake 2 Engines
+## [Yamagi Quake II](http://www.yamagi.org/quake2)
+- Windows: https://deponie.yamagi.org/quake2/windows/?C=N&O=D (source available on Github.)
 ## v3.24, "The Unofficial Patch" by [Knightmare](http://www.markshan.com/knightmare/)
 - Windows: http://www.markshan.com/knightmare/downloads/quake2-3.24-win32.zip (source available on Knightmare's page.)
 
